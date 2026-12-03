@@ -11,7 +11,9 @@ presents everything in a small Streamlit dashboard.
 > The rest of the planned work is described in [docs/phase2_roadmap.md](docs/phase2_roadmap.md) and is
 > **not built yet**.
 
-Author: [Your name] | Guide: [Guide name] | College: [College name]
+Author: Rahul Biswas | Guide: [Guide name] | College: [College name]
+
+Repository: https://github.com/RahulBiswas224/ForgeLens
 
 ---
 
@@ -53,8 +55,8 @@ Python 3.10 or newer is recommended.
 
 ```bash
 # 1. get the code and create an environment
-git clone <your-repo-url> forgelens
-cd forgelens
+git clone https://github.com/RahulBiswas224/ForgeLens.git
+cd ForgeLens
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -151,7 +153,7 @@ Run `streamlit run app.py` from the repository root.
 ## Project structure
 
 ```
-forgelens/
+ForgeLens/
 |-- README.md
 |-- LICENSE
 |-- requirements.txt
