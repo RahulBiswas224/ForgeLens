@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data and models are large, so they stay out of git
+data/raw/*
+!data/raw/.gitkeep
+data/splits/*
+!data/splits/.gitkeep
+models/*.pt
+models/*.json
+!models/.gitkeep
+
+# Generated results (keep the folders, not the files)
+results/tables/*
+results/figures/*
+results/failure_cases/*
+!results/tables/.gitkeep
+!results/figures/.gitkeep
+!results/failure_cases/.gitkeep
+
+# Local files
+.env
+.DS_Store
+*.mp4
